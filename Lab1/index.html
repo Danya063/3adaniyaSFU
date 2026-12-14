@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Язык Go</title>
+  <link rel="stylesheet" href="assets/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="top">
+<header><small>ЯЗЫКИ ПРОГРАММИРОВАНИЯ / 08</small>
+<h1>Go от первой идеи до первой программы</h1></header>
+<nav aria-label="Содержание"><h2>Содержание</h2>
+<ol><li><a href="#history">История создания</a></li><li><a href="#review">Обзор языка</a></li><li><a href="#code">Примеры кода</a></li></ol></nav>
+<article>
+<section id="history"><h2>История создания</h2>
+<figure class="left"><img src="assets/0.svg" alt="2007, 2009, 2012"><figcaption>Три даты в истории Go</figcaption></figure>
+<p>В <time>2007</time> году Роберт Гризмер, Роб Пайк и Кен Томпсон начали проектировать в Google новый язык. Работа над крупными программами требовала много времени на сборку. Разработчики хотели ускорить компиляцию и упростить чтение чужого кода.</p>
+<p>В ноябре 2009 года команда открыла исходный код Go. В марте 2012 года вышла версия <strong>Go 1</strong>. Команда пообещала сохранять совместимость исходных текстов в рамках первой версии языка.</p></section>
+<section id="review"><h2>Обзор языка</h2>
+<figure class="right"><img src="assets/1.svg" alt="int, bool и string"><figcaption>Встроенные типы</figcaption></figure>
+<p>Go использует <em>статическую типизацию</em>. Компилятор может вывести тип из значения. Например, после объявления <code>count := 3</code> переменная хранит целое число. Присвоить ей строку уже нельзя.</p>
+<ul><li>Пакеты объединяют связанные функции и типы.</li><li>Горутины позволяют выполнять несколько задач конкурентно.</li><li>Каналы передают значения между горутинами.</li></ul>
+<table><caption>Типы данных в Go</caption>
+<thead><tr><th scope="col">Тип</th><th scope="col">Назначение</th><th scope="col">Пример</th></tr></thead>
+<tbody><tr><th scope="row">int</th><td>Целое число</td><td>42</td></tr>
+<tr><th scope="row">bool</th><td>Логическое значение</td><td>true</td></tr>
+<tr><th scope="row">string</th><td>Строка</td><td>"Привет"</td></tr></tbody>
+<tfoot><tr><th colspan="3">Нулевые значения по порядку — 0, false и пустая строка</th></tr></tfoot></table></section>
+<section id="code"><h2>Примеры кода</h2>
+<p>Функция <code>sum</code> получает срез целых чисел и возвращает их сумму.</p>
+<pre><code><span class="k">func</span> sum(values []<span class="s">int</span>) <span class="s">int</span> {
+    total := 0
+    <span class="k">for</span> _, value := <span class="k">range</span> values {
+        total += value
+    }
+    <span class="k">return</span> total
+}</code></pre>
+<div class="explanation"><figure class="center"><img src="assets/2.svg" alt="Два плюс три плюс пять равно десяти"><figcaption>Накопление суммы</figcaption></figure>
+<p>Цикл читает числа по очереди. После первого шага в переменной total хранится 2, после второго — 5, после третьего — 10. Индекс элемента здесь не нужен, поэтому вместо него стоит знак подчёркивания.</p></div>
+<p>Поместите этот фрагмент в начало файла <code>main.go</code>, а определение функции sum добавьте ниже.</p>
+<pre><code><span class="k">package</span> main
+
+<span class="k">import</span> <span class="s">"fmt"</span>
+
+<span class="k">func</span> main() {
+    fmt.Println(sum([]<span class="s">int</span>{2, 3, 5}))
+}</code></pre>
+<ul class="tools"><li>Запуск программы — <kbd>go run main.go</kbd></li><li>Вывод — <samp>10</samp></li></ul></section></article>
+<footer><p><a href="https://go.dev/doc/faq">История Go</a> · <a href="https://go.dev/tour/">Интерактивный курс</a> · <a href="#top">К началу</a></p>
+<details open><summary>Использованные теги и свойства CSS</summary><p>a, article, body, caption, code, details, div, em, figcaption, figure, footer, h1, h2, head, header, html, img, kbd, li, link, main, meta, nav, ol, p, pre, samp, section, small, span, strong, summary, table, tbody, td, tfoot, th, thead, time, title, tr, ul</p><p>background, background-color, border, border-bottom, border-collapse, border-radius, border-top, box-sizing, caption-side, clear, color, cursor, display, flex-wrap, float, font-display, font-family, font-size, font-weight, gap, height, letter-spacing, line-height, list-style-image, margin, margin-inline, margin-left, margin-right, margin-top, max-width, outline, outline-offset, overflow-wrap, overflow-x, padding, padding-block, padding-top, scroll-behavior, scroll-margin-top, src, tab-size, text-align, text-decoration-thickness, text-underline-offset, vertical-align, white-space, width, word-spacing</p></details></footer></main>
+</body>
+</html>

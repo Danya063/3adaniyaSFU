@@ -1,0 +1,17 @@
+{
+  "name": "sfu-todomatic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "nanoid": "5.1.16"
+  },
+  "devDependencies": {
+    "vite": "6.4.6"
+  }
+}

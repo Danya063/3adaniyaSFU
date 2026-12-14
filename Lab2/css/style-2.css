@@ -1,0 +1,72 @@
+* { box-sizing:border-box }
+body { margin:0; background:black; color:white; font:12px Arial,sans-serif }
+div { display:flex; flex-wrap:wrap; width:100% }
+.layout { max-width:1200px; margin:auto }
+.cell { height:150px; border:15px solid black; align-items:center; justify-content:center }
+.b0 { background:#CD5C5C }
+.b1 { background:#DC143C }
+.b2 { background:#8B0000 }
+.b3 { background:#FF0000 }
+.b4 { background:#FFC0CB }
+.b5 { background:#FF69B4 }
+.b6 { background:#C71585 }
+.b7 { background:#ADFF2F }
+.b8 { background:#00FF00 }
+.b9 { background:#32CD32 }
+.b10 { background:#00FA9A }
+.b11 { background:#2E8B57 }
+.b12 { background:#006400 }
+.b13 { background:#9ACD32 }
+.b14 { background:#808000 }
+.b15 { background:#FFA07A }
+.b16 { background:#FF4500 }
+.b17 { background:#BC8F8F }
+.b18 { background:#F4A460 }
+.b19 { background:#D2691E }
+.b20 { background:#8B4513 }
+.b21 { background:#A52A2A }
+
+.b0 { width:calc(200% / 3) }
+.b3 { width:calc(100% / 3) }
+.b1,.b2,.side,.b14,.b18 { display:none }
+.pair > div,.b10,.b11,.b12,.b13,.orange > div { width:50% }
+.pink .cell,.b9,.b17,.b21 { height:300px }
+.middle,.end,.stack { display:contents }
+.b9 { order:-1 }
+.b10,.b11 { order:1 }
+@media (min-width:768px) {
+  body { font-size:14px }
+  .b1,.side,.b14 { display:flex }
+  .red > div,.b17,.b21 { width:calc(100% / 3) }
+  .pink .cell { height:150px }
+  .side { width:25% }
+  .b7,.b10,.b11 { height:300px }
+  .b9,.b14 { width:37.5%; order:0 }
+  .b10,.b11,.b12,.b13 { width:18.75%; order:0 }
+  .green { height:450px; flex-direction:column; align-content:flex-start }
+  .middle,.end { display:flex; width:75% }
+  .middle > div,.end > div { width:25% }
+  .middle .b9,.end .b14 { width:50% }
+  .orange { justify-content:space-around }
+  .orange > div { width:calc(100% / 3) }
+  .stack { display:flex; width:calc(200% / 3); flex-direction:column; flex-wrap:wrap; height:300px }
+  .stack .cell { width:50% }
+}
+@media (min-width:1200px) {
+  body { font-size:16px }
+  .b2,.b18 { display:flex }
+  .red > div,.b17,.b18 { width:25% }
+  .pair { width:calc(100% / 3) }
+  .pair .cell { width:100% }
+  .pink .b6 { width:calc(200% / 3); height:300px }
+  .green { flex-direction:row }
+  .side .cell { height:225px }
+  .middle,.end { width:37.5% }
+  .middle .cell,.end .cell { width:50%; height:150px }
+  .middle .b9,.end .b14 { width:100%; height:300px }
+  .orange > div { width:calc(100% / 6) }
+  .stack { width:50%; flex-direction:row }
+  .stack .b19,.stack .b20 { width:50% }
+  .stack .b21 { width:100%; height:150px }
+  .b18 { height:300px }
+}

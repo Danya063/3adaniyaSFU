@@ -1,0 +1,19 @@
+* { box-sizing:border-box }
+body { margin:0; background:#f5f3ed; color:#183938; font:16px/1.5 "Segoe UI",sans-serif }
+main { width:min(880px,94%); margin:4vh auto; padding:clamp(16px,4vw,44px); border-radius:24px; background:white; box-shadow:0 15px 60px #23382e0c }
+h1 { font: bold clamp(26px,4vw,40px)/1.15 Georgia,serif; margin:10px 0 24px }
+small { color:#9a4026; font-weight:700; letter-spacing:2px }
+input,select,textarea,button { font:inherit; border:1px solid #a8bcb4; border-radius:9px; padding:10px 12px; max-width:100%; color:inherit; background:white }
+input:not([type=checkbox]),select,textarea { display:block; width:100%; margin-top:6px }
+input[type=checkbox] { accent-color:#126757; width:18px; height:18px; vertical-align:middle }
+button { cursor:pointer; background:#135b50; color:white; border-color:transparent; font-weight:600 }
+button:hover { background:#0a423b }
+button[type=reset],button.secondary { color:#174c40; background:#e8f2ed }
+:focus-visible { outline:3px solid #ca692c; outline-offset:2px }
+output { display:block; overflow-wrap:anywhere; white-space:pre-line; margin-top:10px }
+[hidden]{display:none}
+section { border-top:1px solid #dae2db; padding:8px 0 20px }
+#guess { font:bold 40px Georgia; color:#aa482f; display:block }
+button { margin-top:12px }
+label { display:block; margin:10px 0 }
+output { color:#175844; font-weight:600 }

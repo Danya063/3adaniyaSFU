@@ -1,0 +1,35 @@
+@font-face { font-family: Oswald; src: url("../assets/fonts/Oswald.ttf") format("truetype"); font-display: swap; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: #203436; background-color: #f8f2e9; font-family: Georgia, serif; font-size: 14px; line-height: 1.65; }
+main { max-width: 850px; margin-inline: auto; padding: clamp(16px,4vw,48px); background: white; }
+h1,h2 { font-family: Oswald,sans-serif; font-weight: 600; letter-spacing: .03em; line-height: 1.2; }
+h1 { font-size: 24px; } h2 { font-size: 18px; }
+section { display: flow-root; clear: both; padding-block: 1em; border-bottom: 1px solid #bbccc4; scroll-margin-top: 1em; }
+figure { margin: 0; text-align: center; } figure img { width: 130px; max-width: 100%; height: auto; vertical-align: middle; }
+.left { float: left; margin-right: 1.5em; } .right { float: right; margin-left: 1.5em; }
+.center img { width: 300px; } figcaption,small { color: #546969; }
+table { border-collapse: collapse; width: 100%; margin-top: 1em; }
+caption { caption-side: top; font-weight: bold; } th,td { border: 1px solid #abbdb4; padding: .45em; text-align: left; } thead { background-color: #dceee6; }
+ul.tools { list-style-image: url("../assets/marker.svg"); }
+pre { overflow-x: auto; padding: 1em; border-radius: .5em; background: #193234; color: #f8f2e9; tab-size: 4; }
+.k { color: #ffcd8b; } .s { color: #9ce0b1; } a { color: #93371d; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+footer { word-spacing: .08em; overflow-wrap: anywhere; }
+
+a:focus-visible, summary:focus-visible { outline: 2px solid #146157; outline-offset: 3px; }
+summary { cursor: pointer; }
+pre code { white-space: pre; }
+
+thead th, tfoot th { background: #873b26; color: white; }
+tbody tr:nth-child(odd) { background: #fcece3; }
+tfoot th { font-size: 12px; font-weight: normal; }
+.explanation { display: flow-root; }
+.center { width: min(100%, 300px); margin-inline: auto; }
+@media (min-width: 700px) {
+  .center { float: left; margin-left: calc(50% - 150px); margin-right: 1em; }
+}
+
+header { border-top: 5px solid #ab4729; padding-top: 18px; }
+nav ol { display:flex; flex-wrap:wrap; gap: 6px 36px; }
+nav { background:#fff3e7; padding: 1px 16px; }
+figure img { border-radius:12px; }

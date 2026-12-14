@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявка на кредит</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<main>
+<small>ЛИЧНЫЕ ФИНАНСЫ</small>
+<h1>Заявка на кредит</h1>
+<form novalidate>
+  <fieldset><legend>Параметры кредита</legend>
+    <div><label for="amount">Сумма, ₽</label><input id="amount" aria-label="Сумма, ₽" name="amount" type="number" min="10000" max="5000000" step="1" placeholder="Сумма, ₽" required><span>От 10 000 до 5 000 000 ₽</span></div>
+    <div><label for="months">Срок</label><select id="months" aria-label="Срок" name="months" required>
+      <option value="">Выберите срок</option>
+      <optgroup label="До года"><option value="6">6 месяцев</option><option value="12">12 месяцев</option></optgroup>
+      <optgroup label="Более года"><option value="24">24 месяца</option><option value="36">36 месяцев</option><option value="60">60 месяцев</option></optgroup>
+    </select></div>
+    <div class="wide"><label for="purpose">Цель кредита</label><input id="purpose" aria-label="Цель кредита" name="purpose" list="goals" maxlength="80" placeholder="Цель кредита" required>
+    <datalist id="goals"><option value="Ремонт"><option value="Образование"><option value="Покупка автомобиля"></datalist></div>
+  </fieldset>
+  <fieldset><legend>Данные заёмщика</legend>
+    <div class="wide"><label for="full">Фамилия и имя</label><input id="full" aria-label="Фамилия и имя" type="text" name="full" autocomplete="name" maxlength="100" placeholder="Фамилия и имя" required></div>
+    <div><label for="birth">Дата рождения</label><input id="birth" name="birth" type="date" required><span>От 18 лет</span></div>
+    <div><label for="income">Доход в месяц, ₽</label><input id="income" aria-label="Доход в месяц, ₽" name="income" type="number" placeholder="Доход в месяц, ₽" required min="1" max="100000000" step="1"></div>
+    <div><label for="phone">Телефон</label><input id="phone" aria-label="Телефон" name="phone" type="tel" autocomplete="tel" placeholder="Телефон +7 (999) 123-45-67" maxlength="22" required></div>
+    <div><label for="email">Электронная почта</label><input id="email" aria-label="Электронная почта" name="email" type="email" autocomplete="email" placeholder="Электронная почта" maxlength="254" required></div>
+    <div class="wide"><label for="note">Комментарий</label><textarea id="note" aria-label="Комментарий" name="note" rows="2" placeholder="Комментарий (необязательно)" maxlength="500"></textarea></div>
+  </fieldset>
+  <label><input type="checkbox" name="consent" required> Согласен на обработку данных</label>
+  <p>Учебная форма. Используйте вымышленные данные.</p>
+  <button type="submit">Проверить заявку</button> <button type="reset">Очистить</button>
+</form>
+<output aria-live="polite"></output>
+</main>
+</body>
+</html>

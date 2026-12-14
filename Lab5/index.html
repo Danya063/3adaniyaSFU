@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript · Вариант 8</title>
+  <script defer src="js/main.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<small>ВАРИАНТ 08</small><h1>Числа и слова</h1>
+<section><h2>1. Угадывание числа</h2>
+<p>Загадайте целое число от 1 до 100. Подскажите, как оно соотносится с моей догадкой.</p>
+<strong id="guess"></strong>
+<div id="answers"><button data-answer="-1">Моё меньше</button> <button data-answer="0">Угадал</button> <button data-answer="1">Моё больше</button></div>
+<output id="history"></output><button class="secondary" id="restart">Новая игра</button></section>
+<section><h2>2. Массив действительных чисел</h2>
+<p>А. Произведение до первого элемента с отрицательным косинусом (радианы).</p>
+<p>Б. Удаление чисел, у которых цифры модуля целой части образуют убывающую арифметическую прогрессию.</p>
+<form id="numbers"><label>Числа через пробел или точку с запятой
+<input name="values" required placeholder="0,5 1 2 975,4 -321 44"></label>
+<button>Вычислить</button><output></output></form></section>
+<section><h2>4. Общие слова</h2>
+<form id="words"><label>Первое предложение<textarea name="first" required></textarea></label>
+<label>Второе предложение<textarea name="second" required></textarea></label>
+<button>Сравнить</button><output></output></form></section>
+</main>
+</body>
+</html>

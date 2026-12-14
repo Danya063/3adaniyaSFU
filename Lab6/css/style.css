@@ -1,0 +1,30 @@
+* { box-sizing:border-box }
+body { margin:0; background:#f5f3ed; color:#183938; font:16px/1.5 "Segoe UI",sans-serif }
+main { width:min(880px,94%); margin:4vh auto; padding:clamp(16px,4vw,44px); border-radius:24px; background:white; box-shadow:0 15px 60px #23382e0c }
+h1 { font: bold clamp(26px,4vw,40px)/1.15 Georgia,serif; margin:10px 0 24px }
+small { color:#9a4026; font-weight:700; letter-spacing:2px }
+input,select,textarea,button { font:inherit; border:1px solid #a8bcb4; border-radius:9px; padding:10px 12px; max-width:100%; color:inherit; background:white }
+input:not([type=checkbox]),select,textarea { display:block; width:100%; margin-top:6px }
+input[type=checkbox] { accent-color:#126757; width:18px; height:18px; vertical-align:middle }
+button { cursor:pointer; background:#135b50; color:white; border-color:transparent; font-weight:600 }
+button:hover { background:#0a423b }
+button[type=reset],button.secondary { color:#174c40; background:#e8f2ed }
+:focus-visible { outline:3px solid #ca692c; outline-offset:2px }
+output { display:block; overflow-wrap:anywhere; white-space:pre-line; margin-top:10px }
+[hidden]{display:none}
+fieldset { border:none; margin:0 0 22px; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:16px 20px; min-width:0 }
+legend { border-top:1px solid #dbe4df; width:100%; padding:18px 0 12px; font-size:20px; font-weight:700 }
+.wide { grid-column:1/-1 }
+fieldset div { min-width:0 }
+span,p { font-size:14px; color:#506464 }
+textarea { resize:vertical }
+@media(max-width:620px) {
+ fieldset { grid-template-columns:1fr }
+ div:has([placeholder]) label, label[for=months] { display:none }
+ input:not([type=checkbox]),select,textarea { margin:0 }
+ button { width:100%; margin-top:8px }
+}
+
+[aria-invalid=true] { outline:2px solid #b63828 }
+.error { display:block; color:#a72919; margin-top:6px }
+output:not(:empty) { background:#e9f5ec; padding:18px; border-radius:12px }
